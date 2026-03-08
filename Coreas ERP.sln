@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Coreas ERP", "Coreas ERP\Coreas ERP.csproj", "{D63CA5B3-0F97-4E0F-8009-101BE9C23E2D}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "InstaladorCBG", "InstaladorCBG\InstaladorCBG.vdproj", "{11C70B2C-F8AF-E624-2990-F635E08D2E21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D63CA5B3-0F97-4E0F-8009-101BE9C23E2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D63CA5B3-0F97-4E0F-8009-101BE9C23E2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D63CA5B3-0F97-4E0F-8009-101BE9C23E2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D63CA5B3-0F97-4E0F-8009-101BE9C23E2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11C70B2C-F8AF-E624-2990-F635E08D2E21}.Debug|Any CPU.ActiveCfg = Debug
+		{11C70B2C-F8AF-E624-2990-F635E08D2E21}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9FBD3BF7-9612-4BCC-92C9-33A591B2957F}
+	EndGlobalSection
+EndGlobal
